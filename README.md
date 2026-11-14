@@ -8,7 +8,7 @@ Code for the paper **"WuNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct I
 |---|---|
 | `common/` | language metadata and prompts (`langs.py`), data preparation, romanization (`romanize.py`), word-by-word uroman-to-native conversion (`uroman2native.py`), IndicTrans2 data preparation, result tables |
 | `fewshot/run_prompt.py` | zero-, one- and three-shot prompting |
-| `lora/` | LoRA training (`train_llm.py`; `train_llm_julia2.py` for the 6k runs) and decoding (`infer_llm.py`); IndicTrans2 baseline (`infer_it2.py`) |
+| `lora/` | LoRA training: `train_llm.py` (JURECA-DC, full-data 28k runs) and `train_llm_julia2.py` (Julia 2, 6k runs); the number of training pairs per direction is set with `--max_per_direction`. Decoding with `infer_llm.py`; IndicTrans2 baseline with `infer_it2.py` |
 | `exp2_convert.py` | Exp. 2: word-by-word conversion of the uroman output back to native script |
 | `lexdec.py`, `exp2_lmdecode.py` | Exp. 3: MMS zero-shot decoding (lexicon + n-gram LM + beam search) of the uroman output |
 | `jobs/` | Slurm job scripts for all experiments |
