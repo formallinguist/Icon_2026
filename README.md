@@ -26,7 +26,7 @@ Code for the paper **"WuNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct I
 | Hunyuan-MT-7B | [tencent/Hunyuan-MT-7B](https://huggingface.co/tencent/Hunyuan-MT-7B) |
 | IndicTrans2-1B (baseline) | [ai4bharat/indictrans2-indic-indic-1B](https://huggingface.co/ai4bharat/indictrans2-indic-indic-1B) |
 
-Each model is subject to its own license, which also applies to LoRA adapters trained on it. **Note on Hunyuan-MT-7B:** the Tencent Hunyuan Community License does not apply in the European Union, the United Kingdom and South Korea, so we do not distribute adapters trained on this model.
+These are the models used in our experiments.
 
 ## Data
 
