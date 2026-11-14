@@ -14,6 +14,20 @@ Code for the paper **"WuNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct I
 | `jobs/` | Slurm job scripts for all experiments |
 | `requirements*.txt`, `llm_freeze_clean.txt` | Python environments (LLMs, IndicXlit, IndicTrans2) and exact package versions |
 
+## Models
+
+| Model | Hugging Face |
+|---|---|
+| Sarvam-30B | [sarvamai/sarvam-30b](https://huggingface.co/sarvamai/sarvam-30b) |
+| Gemma-3-12B-it | [google/gemma-3-12b-it](https://huggingface.co/google/gemma-3-12b-it) |
+| Qwen3-14B | [Qwen/Qwen3-14B](https://huggingface.co/Qwen/Qwen3-14B) |
+| Tiny-Aya-Fire-3B | [CohereLabs/tiny-aya-fire](https://huggingface.co/CohereLabs/tiny-aya-fire) |
+| Llama-3.1-8B-Instruct | [meta-llama/Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) |
+| Hunyuan-MT-7B | [tencent/Hunyuan-MT-7B](https://huggingface.co/tencent/Hunyuan-MT-7B) |
+| IndicTrans2-1B (baseline) | [ai4bharat/indictrans2-indic-indic-1B](https://huggingface.co/ai4bharat/indictrans2-indic-indic-1B) |
+
+Each model is subject to its own license, which also applies to LoRA adapters trained on it. **Note on Hunyuan-MT-7B:** the Tencent Hunyuan Community License does not apply in the European Union, the United Kingdom and South Korea, so we do not distribute adapters trained on this model.
+
 ## Data
 
 The shared-task data is **not included**: it is available only to registered participants under the organizers' data usage policy. See the [shared-task page](https://coildsharedtask.github.io/home/) for access. After downloading, `common/prepare_data.py` and `common/prepare_test.py` create the JSONL files in `data/jsonl/`, and `jobs/romanize_jureca.sh` and `jobs/romanize_dev_targets.sh` create the romanized versions (uroman and IndicXlit).
