@@ -1,0 +1,16 @@
+# data (restricted to registered shared-task participants) and outputs
+data/
+out/
+results/
+logs/
+backup/
+submission/
+final/
+# caches and model files
+__pycache__/
+*.pyc
+hf_cache/
+.cache/
+*.safetensors
+*.bin
+*.pt

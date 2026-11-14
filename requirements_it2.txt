@@ -1,0 +1,12 @@
+# env "it2": IndicTrans2 reference line only
+torch
+transformers>=4.46,<4.50
+peft>=0.13
+datasets
+accelerate
+sentencepiece
+sacrebleu
+IndicTransToolkit
+pandas
+openpyxl
+huggingface_hub

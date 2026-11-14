@@ -1,0 +1,7 @@
+# env "xlit": IndicXlit + uroman, CPU only. Pin torch so fairseq installs cleanly.
+torch==2.1.2
+ai4bharat-transliteration
+uroman
+sacrebleu
+pandas
+openpyxl

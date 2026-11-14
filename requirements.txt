@@ -1,0 +1,12 @@
+# env "llm": prompting + LoRA for Sarvam-30B / Gemma-based fallback.  vLLM is installed by the Sarvam hotpatch script.
+torch
+transformers>=4.51,<5
+peft>=0.14
+bitsandbytes>=0.45
+accelerate
+datasets
+sacrebleu
+pandas
+openpyxl
+huggingface_hub
+sentencepiece
