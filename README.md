@@ -47,7 +47,18 @@ The job scripts read four optional environment variables: `ICON_ROOT` (this fold
 | Romanization adapters (uroman), Exp. 1–3 | decoding with `jobs/infer_r2r.sh`; Exp. 2 with `exp2_convert.py`; Exp. 3 with `jobs/exp2lm.sh` (tuning) and `jobs/exp2lm_final.sh` |
 
 See the header of each script for its options. Hyperparameters and compute details are given in Appendices C and D of the paper.
-
 ## Citation
 
-If you use this code, please cite our paper (the BibTeX entry will be added once the proceedings are published).
+If you use this code, please cite our paper:
+
+```bibtex
+@misc{chikkala2026wunlp,
+  title         = {{W{\"u}NLP} at {COILD-INDIC-MT} 2026: {LoRA}-Tuned {LLMs} for Direct {Indic--Indic} Translation and the Cost of Romanization},
+  author        = {Chikkala, Ravi Kiran and Walling, Jemsungba and Keller, Lennart and Glava{\v{s}}, Goran},
+  year          = {2026},
+  eprint        = {2612.13565},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.13565}
+}
+```
